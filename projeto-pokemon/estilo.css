@@ -1,0 +1,167 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+header{
+  background-image: linear-gradient(to bottom, #3a3aff9f, #4747ff);
+  border-bottom: 5px solid #0000ff7e;
+}
+
+header p{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+main{
+    box-shadow: 0px 2px 6px 0px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.texto{
+    padding-bottom: 10px;
+}
+
+.texto p{
+    border: 2px solid #2e2eff;
+    border-radius: 20px;
+    margin: 5px 50px 10px 50px;
+    padding-bottom: 10px;
+}
+
+picture img{
+    border-radius: 15px;
+}
+
+.texto a{
+    text-decoration: none;
+    color: #ebbc00;
+    font-weight: bold;
+    transition-duration: 0.5s;
+}
+
+.texto a:hover{
+    background-color: #4747ffc9;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+footer{
+    background-image: linear-gradient(to bottom, #3a3affd3, #4747ff);
+}
+
+footer a{
+    transition-duration: 0.5s;
+}
+
+footer a:hover{
+    padding: 5px;
+    background-color: #2727ffbd;
+    border-radius: 15px;
+}
+
+div a{
+    display: block;
+    text-align: center;
+    margin: auto;
+    margin-top: 5px;
+    width: 30%;
+    background-color: #4747ffde;
+    color: #E8EDF5;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition-duration: 0.5s;
+}
+
+div a:hover{
+    padding: 2px;
+    background-color: #4747ff;
+    color: rgb(255, 255, 0)
+}
+
+div img{
+    box-shadow: 3px 2px 8px 0px;
+}
+
+.comeco img{
+    margin-left: 10px;
+    border-radius: 15px;
+}
+
+section iframe{
+    width: 60%;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+section a{
+    text-decoration: none;
+    color: #ebbc00;
+    font-weight: bold;
+    transition-duration: 0.5s;
+}
+
+section a:hover{
+    background-color: #4747ffc9;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+section p{
+    margin: 10px 15px 30px 15px;
+    color: #263238;
+    text-align: justify;
+    text-indent: 20px;
+}
+
+section h2{
+    font-size: 24px;
+    font-weight: bolder;
+    color: #263238;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+body{
+    background-color: #EAF2FA;
+}
+
+header{
+    width: 100%;
+    margin: 0px;
+    padding-bottom: 1px;
+}
+
+main{
+    width: 90%;
+    margin: auto;
+    margin-bottom: 10px;
+    padding-top: 25px;
+    background-color: #f0f8ff;
+    color: #263238;
+}
+
+main h1{
+    font-size: 30px;
+    color: #263238;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.gs img{
+    margin: auto;
+}
+
+.kyogre img{
+    margin: auto;
+}
+
+.fogo img{
+    margin: auto;
+}
